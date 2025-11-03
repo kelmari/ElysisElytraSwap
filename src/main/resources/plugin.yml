@@ -1,0 +1,7 @@
+name: ElysisElytraSwap
+version: '${project.version}'
+main: ru.dercec.plugin.elysiselytraswap.PluginCore
+api-version: '1.16'
+description: "Добавляет систему свапа элитр на нагрудник используя hotbar"
+commands:
+  elysiselytraswap:
